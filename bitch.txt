@@ -13,7 +13,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -43,7 +43,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {},
                                     unique = "da8149bd-3acc-4076-ba2e-0e8b4f1670aa",
                                 },
@@ -145,7 +145,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -184,7 +184,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -193,7 +193,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -213,7 +213,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -223,7 +223,7 @@ local profiles = {
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -232,7 +232,7 @@ local profiles = {
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -255,7 +255,7 @@ local profiles = {
                                     unique = "486241ae-0a72-4110-9ff0-cc305859493a",
                                 },
                             },
-                            title = "parrots for downg or op",
+                            title = "legendary offers only",
                         },
                         widget_kind = "collection",
                     },
@@ -266,7 +266,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -346,7 +346,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -379,7 +379,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -389,7 +389,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -398,7 +398,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -476,7 +476,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -485,7 +485,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -502,7 +502,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            title = "silver dropping.",
+                            title = "fair trades preferred",
                             trades = {
                                 [1] = {
                                     can_vote = false,
@@ -539,7 +539,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -591,7 +591,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 2,
                                                 rideable = true,
@@ -726,7 +726,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -744,7 +744,7 @@ local profiles = {
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -761,7 +761,7 @@ local profiles = {
                                     },
                                 },
                             },
-                            title = "dp no offer",
+                            title = "dream pets - no lowballs",
                         },
                         widget_kind = "wishlist",
                     },
@@ -774,7 +774,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -853,7 +853,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -889,7 +889,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -938,7 +938,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1053,7 +1053,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 4,
                                                 flyable = true,
@@ -1066,7 +1066,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1124,7 +1124,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1134,7 +1134,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1236,7 +1236,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1305,7 +1305,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 2,
                                                 flyable = true,
@@ -1333,7 +1333,7 @@ local profiles = {
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1342,7 +1342,7 @@ local profiles = {
                                         },
                                         [6] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1351,7 +1351,7 @@ local profiles = {
                                         },
                                         [7] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1360,14 +1360,14 @@ local profiles = {
                                         },
                                         [8] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 3,
                                             },
                                         },
                                         [9] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1421,7 +1421,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1431,7 +1431,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1461,7 +1461,7 @@ local profiles = {
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1555,7 +1555,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 2,
                                                 rideable = true,
@@ -1628,7 +1628,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1640,7 +1640,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1673,7 +1673,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1774,7 +1774,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -1784,7 +1784,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1794,7 +1794,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 1,
                                                 flyable = true,
@@ -1828,7 +1828,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 5,
                                                 rideable = true,
@@ -1845,7 +1845,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 1,
                                                 flyable = true,
@@ -1855,7 +1855,7 @@ local profiles = {
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1866,7 +1866,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1933,7 +1933,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1978,7 +1978,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -1988,7 +1988,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 1,
                                                 flyable = true,
@@ -2014,7 +2014,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2102,7 +2102,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2112,7 +2112,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2122,7 +2122,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2178,7 +2178,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2304,7 +2304,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -2330,7 +2330,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -2338,7 +2338,7 @@ local profiles = {
                                     },
                                 },
                             },
-                            title = "DP (wont offer)",
+                            title = "looking for these",
                         },
                         widget_kind = "wishlist",
                     },
@@ -2351,7 +2351,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2468,7 +2468,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2477,7 +2477,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -2485,7 +2485,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2527,7 +2527,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -2732,7 +2732,7 @@ local profiles = {
                                     unique = "2_cb98db7829da414989a0fdafa3524dea",
                                 },
                             },
-                            title = "cars",
+                            title = "my vehicles collection",
                         },
                         widget_kind = "collection",
                     },
@@ -2825,12 +2825,12 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {},
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "cow",
+                                    kind = "pig",
                                     properties = {},
                                 },
                                 [4] = {
@@ -2840,7 +2840,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {},
                                 },
                                 [6] = {
@@ -2855,7 +2855,7 @@ local profiles = {
                                 },
                                 [8] = {
                                     category = "pets",
-                                    kind = "kangaroo",
+                                    kind = "arctic_reindeer",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -3043,7 +3043,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -3052,7 +3052,7 @@ local profiles = {
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -3070,7 +3070,7 @@ local profiles = {
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -3360,7 +3360,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -3523,7 +3523,7 @@ local profiles = {
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -3532,7 +3532,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -3550,7 +3550,7 @@ local profiles = {
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "cow",
+                                    kind = "pig",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -3594,7 +3594,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3725,7 +3725,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3793,7 +3793,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3887,7 +3887,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3899,7 +3899,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3956,7 +3956,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -3968,7 +3968,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -3976,7 +3976,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -4098,7 +4098,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -4106,7 +4106,7 @@ local profiles = {
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -4602,7 +4602,7 @@ local profiles = {
                                 },
                                 [19] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         rideable = true,
                                     },
@@ -4939,7 +4939,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         rideable = true,
                                     },
@@ -5143,7 +5143,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -5209,7 +5209,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -5217,7 +5217,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 4,
                                                 flyable = true,
@@ -5413,7 +5413,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -5946,7 +5946,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -7115,7 +7115,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7124,7 +7124,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7133,7 +7133,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7142,7 +7142,7 @@ local profiles = {
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7151,7 +7151,7 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7277,7 +7277,7 @@ local profiles = {
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -7587,7 +7587,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -7721,7 +7721,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {},
                                     unique = "95b18ae0-3079-46cd-8283-b7037f9322f1",
                                 },
@@ -7765,7 +7765,7 @@ local profiles = {
                                 },
                                 [9] = {
                                     category = "pets",
-                                    kind = "cow",
+                                    kind = "pig",
                                     properties = {
                                         rideable = true,
                                     },
@@ -7801,17 +7801,17 @@ local profiles = {
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {},
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {},
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -7820,7 +7820,7 @@ local profiles = {
                                 },
                                 [8] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -7833,7 +7833,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -8055,7 +8055,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -8232,7 +8232,7 @@ local profiles = {
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -8284,7 +8284,7 @@ local profiles = {
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -8551,7 +8551,7 @@ local profiles = {
                                             },
                                         },
                                         category = "pets",
-                                        kind = "turtle",
+                                        kind = "flamingo",
                                         properties = {},
                                         unique = "95b18ae0-3079-46cd-8283-b7037f9322f1",
                                     },
@@ -8562,7 +8562,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -8620,7 +8620,7 @@ local profiles = {
                                 },
                                 [10] = {
                                     category = "pets",
-                                    kind = "cow",
+                                    kind = "pig",
                                     properties = {
                                         rideable = true,
                                     },
@@ -8682,7 +8682,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {},
                                     unique = "95b18ae0-3079-46cd-8283-b7037f9322f1",
                                 },
@@ -8741,7 +8741,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -8772,7 +8772,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 5,
                                             },
@@ -9110,14 +9110,14 @@ local profiles = {
                 [5] = {
                     [1] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "cow",
+                                        kind = "pig",
                                         properties = {
                                             rideable = true,
                                         },
@@ -9206,7 +9206,7 @@ local profiles = {
                 [6] = {
                     [1] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -9228,7 +9228,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -9338,7 +9338,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -10822,7 +10822,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -10840,7 +10840,7 @@ local profiles = {
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -11031,7 +11031,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "a1a5a2",
                             pets = {},
                         },
@@ -11039,7 +11039,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "a1a5a2",
                             pets = {},
                         },
@@ -11121,7 +11121,7 @@ local profiles = {
                                 },
                                 [18] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {},
                                     unique = "2_7e68b9d14f444aa8b83ecb898631d3a7",
                                 },
@@ -11248,7 +11248,7 @@ local profiles = {
                                 },
                                 [8] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {},
                                     unique = "2_7e68b9d14f444aa8b83ecb898631d3a7",
                                 },
@@ -11925,7 +11925,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -11933,7 +11933,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -11943,7 +11943,7 @@ local profiles = {
                 [2] = {
                     [1] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             color = "636465",
                             pets = {
                                 [1] = {
@@ -11951,7 +11951,7 @@ local profiles = {
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "frost_dragon",
+                                        kind = "shadow_dragon",
                                         properties = {
                                             flyable = true,
                                             rideable = true,
@@ -12004,7 +12004,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             color = "636465",
                             pets = {
                                 [1] = {
@@ -12096,7 +12096,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -12104,7 +12104,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             color = "636465",
                             pets = {},
                         },
@@ -12115,7 +12115,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -12134,7 +12134,7 @@ local profiles = {
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -12162,7 +12162,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {
                                 [1] = {
@@ -12170,7 +12170,7 @@ local profiles = {
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "frost_dragon",
+                                        kind = "shadow_dragon",
                                         properties = {
                                             flyable = true,
                                             rideable = true,
@@ -12204,7 +12204,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -12212,7 +12212,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -12220,7 +12220,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "636465",
                             pets = {},
                         },
@@ -14090,7 +14090,7 @@ local profiles = {
                                 },
                                 [13] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {},
                                     unique = "2_fe1a420f5c0348bb83809aa475db416e",
                                 },
@@ -14113,7 +14113,7 @@ local profiles = {
                                 },
                                 [16] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {
                                         rideable = true,
                                     },
@@ -14156,7 +14156,7 @@ local profiles = {
                                 },
                                 [20] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -15711,7 +15711,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -15725,7 +15725,7 @@ local profiles = {
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -15748,7 +15748,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -17455,7 +17455,7 @@ local profiles = {
                 [6] = {
                     [1] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -18478,7 +18478,7 @@ local profiles = {
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         rideable = true,
                                     },
@@ -18518,7 +18518,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "dfdfdf",
                             pets = {},
                         },
@@ -18566,7 +18566,7 @@ local profiles = {
                                 },
                                 [8] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {},
                                 },
                             },
@@ -18611,7 +18611,7 @@ local profiles = {
                 [3] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "ffffff",
                             pets = {},
                         },
@@ -18619,7 +18619,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "ededed",
                             pets = {},
                         },
@@ -18627,7 +18627,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "dddddd",
                             pets = {},
                         },
@@ -18635,7 +18635,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "c8c8c8",
                             pets = {},
                         },
@@ -19892,7 +19892,7 @@ local profiles = {
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -19900,7 +19900,7 @@ local profiles = {
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -19967,7 +19967,7 @@ local profiles = {
                                 },
                                 [8] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -19982,7 +19982,7 @@ local profiles = {
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -20071,7 +20071,7 @@ local profiles = {
                 [3] = {
                     [1] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             color = "f8d7ed",
                             pets = {
                                 [1] = {
@@ -20300,7 +20300,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "c3dceb",
                             pets = {
                                 [1] = {
@@ -20378,7 +20378,7 @@ c( ã£    ã£",
                 [4] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {
                                 [1] = {
@@ -20780,7 +20780,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -20939,7 +20939,7 @@ c( ã£    ã£",
                                             },
                                         },
                                         category = "pets",
-                                        kind = "frost_dragon",
+                                        kind = "shadow_dragon",
                                         paint_colors = {
                                             [1] = {
                                                 [1] = 0.6235294342041016,
@@ -21089,7 +21089,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -21099,7 +21099,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -21252,7 +21252,7 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -21260,7 +21260,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -21268,7 +21268,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "cbb6e6",
                             pets = {},
                         },
@@ -21395,7 +21395,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -24456,7 +24456,7 @@ c( ã£    ã£",
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "frost_dragon",
+                                        kind = "shadow_dragon",
                                         properties = {
                                             flyable = true,
                                             neon = true,
@@ -24474,7 +24474,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -24565,7 +24565,7 @@ c( ã£    ã£",
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "kangaroo",
+                                    kind = "arctic_reindeer",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -24652,7 +24652,7 @@ c( ã£    ã£",
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -24730,7 +24730,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 5,
                                                 flyable = true,
@@ -24740,7 +24740,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -24752,7 +24752,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -24762,7 +24762,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -24835,7 +24835,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 4,
                                                 flyable = true,
@@ -25235,7 +25235,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -25290,7 +25290,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -25308,7 +25308,7 @@ c( ã£    ã£",
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         rideable = true,
                                     },
@@ -25454,7 +25454,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -25601,7 +25601,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "111111",
                             pets = {},
                         },
@@ -25624,7 +25624,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -25634,7 +25634,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 3,
                                                 rideable = true,
@@ -25642,7 +25642,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -25651,7 +25651,7 @@ c( ã£    ã£",
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 5,
                                                 rideable = true,
@@ -25739,7 +25739,7 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "111111",
                             pets = {},
                         },
@@ -25747,7 +25747,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "111111",
                             pets = {},
                         },
@@ -25970,7 +25970,7 @@ c( ã£    ã£",
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -25979,7 +25979,7 @@ c( ã£    ã£",
                                         },
                                         [6] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -26008,7 +26008,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -26269,7 +26269,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -26351,7 +26351,7 @@ c( ã£    ã£",
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -26369,7 +26369,7 @@ c( ã£    ã£",
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -26387,7 +26387,7 @@ c( ã£    ã£",
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {},
                                 },
                                 [7] = {
@@ -26900,7 +26900,7 @@ c( ã£    ã£",
                 [4] = {
                     [1] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -26954,7 +26954,7 @@ c( ã£    ã£",
                 [5] = {
                     [1] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -26979,7 +26979,7 @@ c( ã£    ã£",
                     },
                     [3] = {
                         widget_data = {
-                            background = "graveyard",
+                            background = "ocean",
                             pets = {
                                 [1] = {
                                     i = 1,
@@ -27697,7 +27697,7 @@ c( ã£    ã£",
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "frost_dragon",
+                                        kind = "shadow_dragon",
                                         properties = {
                                             flyable = true,
                                             rideable = true,
@@ -27788,7 +27788,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28218,14 +28218,14 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -28234,28 +28234,28 @@ c( ã£    ã£",
                 [3] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
                     },
                     [3] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -28307,7 +28307,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -28316,7 +28316,7 @@ c( ã£    ã£",
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {},
                                     unique = "1c6a0a8f-3968-44a5-8adc-9acfc87450d8",
                                 },
@@ -28332,7 +28332,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28344,7 +28344,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28371,7 +28371,7 @@ c( ã£    ã£",
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28553,7 +28553,7 @@ c( ã£    ã£",
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -28561,7 +28561,7 @@ c( ã£    ã£",
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -28613,7 +28613,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 3,
                                                 flyable = true,
@@ -28624,7 +28624,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -28698,7 +28698,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28719,7 +28719,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 2,
                                                 flyable = true,
@@ -28729,7 +28729,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28856,7 +28856,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28865,7 +28865,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 2,
                                                 flyable = true,
@@ -28911,7 +28911,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -28985,7 +28985,7 @@ c( ã£    ã£",
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -29025,7 +29025,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29061,7 +29061,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29111,7 +29111,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29134,7 +29134,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29163,7 +29163,7 @@ c( ã£    ã£",
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29172,7 +29172,7 @@ c( ã£    ã£",
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -29197,7 +29197,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "frost_dragon",
+                                            kind = "shadow_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29223,7 +29223,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "evil_unicorn",
+                                            kind = "crow",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29260,7 +29260,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29356,7 +29356,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -29365,7 +29365,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 2,
                                                 flyable = true,
@@ -29694,7 +29694,7 @@ c( ã£    ã£",
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -29882,7 +29882,7 @@ c( ã£    ã£",
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         rideable = true,
                                     },
@@ -30316,7 +30316,7 @@ c( ã£    ã£",
                 [1] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "98c2db",
                             pets = {
                                 [1] = {
@@ -30472,7 +30472,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "e1a4c2",
                             pets = {},
                         },
@@ -30509,7 +30509,7 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "98c2db",
                             pets = {},
                         },
@@ -30640,7 +30640,7 @@ c( ã£    ã£",
                                 },
                                 [6] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -30649,7 +30649,7 @@ c( ã£    ã£",
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -31119,7 +31119,7 @@ c( ã£    ã£",
                                     unique = "2_e755df9db08c43949bde084f847e2823",
                                 },
                             },
-                            title = "Wingsâ™¥ï¸",
+                            title = "recent wins"gsâ™¥ï¸",
                         },
                         widget_kind = "collection",
                     },
@@ -31127,7 +31127,7 @@ c( ã£    ã£",
                 [5] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "fff67b",
                             pets = {
                                 [1] = {
@@ -31156,7 +31156,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -31169,7 +31169,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -31178,7 +31178,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -31187,7 +31187,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -31196,7 +31196,7 @@ c( ã£    ã£",
                                         },
                                         [4] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -31205,14 +31205,14 @@ c( ã£    ã£",
                                         },
                                         [5] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 1,
                                             },
                                         },
                                         [6] = {
                                             category = "pets",
-                                            kind = "santa_dog",
+                                            kind = "giraffe",
                                             properties = {
                                                 age = 6,
                                                 rideable = true,
@@ -31338,7 +31338,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "f4d2e3",
                             pets = {
                                 [1] = {
@@ -31463,7 +31463,7 @@ c( ã£    ã£",
                 [6] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "2c651d",
                             pets = {},
                         },
@@ -31471,7 +31471,7 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "ffdbf3",
                             pets = {},
                         },
@@ -31479,7 +31479,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "591212",
                             pets = {
                                 [1] = {
@@ -31504,7 +31504,7 @@ c( ã£    ã£",
                 [7] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -33206,7 +33206,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -33227,7 +33227,7 @@ c( ã£    ã£",
                                 },
                                 [12] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -33244,7 +33244,7 @@ c( ã£    ã£",
                                 },
                                 [14] = {
                                     category = "pets",
-                                    kind = "kangaroo",
+                                    kind = "arctic_reindeer",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -33280,7 +33280,7 @@ c( ã£    ã£",
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         flyable = true,
                                         rideable = true,
@@ -33314,7 +33314,7 @@ c( ã£    ã£",
                                 },
                                 [9] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -33323,7 +33323,7 @@ c( ã£    ã£",
                                     unique = "df48ca5f-84ec-4144-9e3d-6f01933f5a41",
                                 },
                             },
-                            title = "ï¼¡ï½ï½–ï½‡ï½‡ ï¼¯ï½Žï½Œï½™ ï¼¯ï½",
+                            title = "AMGG ONLY OP",
                         },
                         widget_kind = "collection",
                     },
@@ -33363,7 +33363,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼¬ï½†",
+                            title = "LF",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33434,7 +33434,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼·ï½ï½Žï½” ï¼¡ï½“ ï¼¡ï½„ï½„ï½“",
+                            title = "Want as adds",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33458,7 +33458,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼®ï½”ï½™",
+                            title = "NTY",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33500,7 +33500,7 @@ c( ã£    ã£",
                                 },
                                 [15] = {
                                     category = "pets",
-                                    kind = "kangaroo",
+                                    kind = "arctic_reindeer",
                                     properties = {},
                                 },
                                 [16] = {
@@ -33510,7 +33510,7 @@ c( ã£    ã£",
                                 },
                                 [17] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {},
                                 },
                                 [18] = {
@@ -33530,17 +33530,17 @@ c( ã£    ã£",
                                 },
                                 [20] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {},
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "turtle",
+                                    kind = "flamingo",
                                     properties = {},
                                 },
                                 [4] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {},
                                 },
                                 [5] = {
@@ -33555,7 +33555,7 @@ c( ã£    ã£",
                                 },
                                 [7] = {
                                     category = "pets",
-                                    kind = "cow",
+                                    kind = "pig",
                                     properties = {},
                                 },
                                 [8] = {
@@ -33569,7 +33569,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼°ï½…ï½”ï½“ ï¼© ï¼¬ï½‰ï½‹ï½… (ï¼®ï½Œï½†)",
+                            title = "Pets I like (NLF)",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33579,7 +33579,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "evil_unicorn",
+                                    kind = "crow",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -33654,7 +33654,7 @@ c( ã£    ã£",
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "santa_dog",
+                                    kind = "giraffe",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -33672,7 +33672,7 @@ c( ã£    ã£",
                                 },
                                 [3] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -33690,7 +33690,7 @@ c( ã£    ã£",
                                 },
                                 [5] = {
                                     category = "pets",
-                                    kind = "springfest_2023_goose",
+                                    kind = "halloween_2025_cryptid",
                                     properties = {
                                         flyable = true,
                                         mega_neon = true,
@@ -33730,7 +33730,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼¤ï½ï½“ ï¼ˆï¼®ï½Œï½†ï¼‰",
+                            title = "DPs (NLF)",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33747,7 +33747,7 @@ c( ã£    ã£",
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "parrot",
+                                    kind = "owl",
                                     properties = {},
                                 },
                                 [3] = {
@@ -33786,7 +33786,7 @@ c( ã£    ã£",
                                     properties = {},
                                 },
                             },
-                            title = "ï¼°ï½…ï½”ï½“ ï¼© ï¼¤ï½ï½Žâ€™ï½” ï¼¬ï½‰ï½‹ï½…",
+                            title = "Pets I dont like",
                         },
                         widget_kind = "wishlist",
                     },
@@ -33957,13 +33957,13 @@ c( ã£    ã£",
                     [1] = {
                         widget_data = {
                             items = {},
-                            title = "luv",
+                            title = "favorites",
                         },
                         widget_kind = "collection",
                     },
                     [2] = {
                         widget_data = {
-                            background = "meteor",
+                            background = "space",
                             pets = {},
                         },
                         widget_kind = "display",
@@ -33977,7 +33977,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -33989,7 +33989,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34054,7 +34054,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34190,7 +34190,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                            kind = "winter_2024_fairy_bat_dragon",
                                             properties = {
                                                 age = 4,
                                                 flyable = true,
@@ -34199,7 +34199,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34532,15 +34532,15 @@ c( ã£    ã£",
                 [1] = {
                     [1] = {
                         widget_data = {
-                            body = "Haiii i love adopt me and i finally got my dp!! Yayyy ! And  respectfully  dont trade me if you dont know values ! ",
-                            title = "About me! ^^",
+                            body = "Hey! Looking for fair trades only. Check my wishlist before offering. Have a good day!",
+                            title = "hello traders!",
                         },
                         widget_kind = "about_me",
                     },
                     [2] = {
                         widget_data = {
-                            body = "Ive been playing adopt me for like 1 or 2 years and im lf some new outifts so if youâ€™re selling outfits trade me and tell me! Have a great day ",
-                            title = "About Me!^^",
+                            body = "Active trader. Prefer neon/mega pets. Feel free to offer!",
+                            title = "player info",
                         },
                         widget_kind = "about_me",
                     },
@@ -34570,7 +34570,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34582,7 +34582,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "springfest_2023_goose",
+                                            kind = "halloween_2025_cryptid",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34645,7 +34645,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34654,7 +34654,7 @@ c( ã£    ã£",
                                         },
                                         [3] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34681,7 +34681,7 @@ c( ã£    ã£",
                                         },
                                         [6] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34690,7 +34690,7 @@ c( ã£    ã£",
                                         },
                                         [7] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34699,7 +34699,7 @@ c( ã£    ã£",
                                         },
                                         [8] = {
                                             category = "pets",
-                                            kind = "kangaroo",
+                                            kind = "arctic_reindeer",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34743,7 +34743,7 @@ c( ã£    ã£",
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "parrot",
+                                            kind = "owl",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -34813,7 +34813,7 @@ c( ã£    ã£",
                             items = {
                                 [1] = {
                                     category = "pets",
-                                    kind = "frost_dragon",
+                                    kind = "shadow_dragon",
                                     properties = {
                                         flyable = true,
                                         neon = true,
@@ -35145,7 +35145,7 @@ c( ã£    ã£",
                 [1] = {
                     [1] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "d9e4a7",
                             pets = {
                                 [1] = {
@@ -35153,7 +35153,7 @@ c( ã£    ã£",
                                     item = {
                                         accessories = {},
                                         category = "pets",
-                                        kind = "turtle",
+                                        kind = "flamingo",
                                         properties = {
                                             flyable = true,
                                             neon = true,
@@ -35273,7 +35273,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 4,
                                             },
@@ -35346,7 +35346,7 @@ c( ã£    ã£",
                                         },
                                         [2] = {
                                             category = "pets",
-                                            kind = "turtle",
+                                            kind = "flamingo",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -35498,7 +35498,7 @@ c( ã£    ã£",
                     },
                     [2] = {
                         widget_data = {
-                            body = "ÐŸÑ€Ð¾Ð´Ð°ÑŽ ÑÐºÐ¸Ð½Ñ‹ Ð·Ð° 50 Ð±Ð°ÐºÑÐ¾Ð² Ð¿Ñ€Ñ‹Ð³Ð½Ð¸ ÐµÑÐ»Ð¸ Ñ…Ð¾Ñ‡ÐµÑˆÑŒ Ð¿Ð¾ÑÐ¼Ð¾Ñ‚Ñ€ÐµÑ‚ÑŒ ,Ð¸Ð»Ð¸ Ð½Ð°Ð¿Ð¸ÑˆÐ¸ Ð² Ñ‡Ð°Ñ‚ :3",
+                            body = "Selling skins for 50 bucks, jump if interested or write in chat :3",
                         },
                         widget_kind = "about_me",
                     },
@@ -35512,7 +35512,7 @@ c( ã£    ã£",
                                 },
                                 [2] = {
                                     category = "pets",
-                                    kind = "winter_2022_strawberry_shortcake_bat_dragon",
+                                    kind = "winter_2024_fairy_bat_dragon",
                                     properties = {},
                                 },
                                 [3] = {
@@ -35526,7 +35526,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            background = "flowers",
+                            background = "sunset",
                             color = "c29882",
                             pets = {
                                 [1] = {
@@ -35591,7 +35591,7 @@ c( ã£    ã£",
                 [1] = {
                     [1] = {
                         widget_data = {
-                            title = "WinðŸ¥°",
+                            title = "recent wins"ðŸ¥°",
                             trades = {
                                 [1] = {
                                     recipient_items = {
@@ -35608,7 +35608,7 @@ c( ã£    ã£",
                                     sender_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -35677,20 +35677,20 @@ c( ã£    ã£",
                     [2] = {
                         widget_data = {
                             items = {},
-                            title = "Trading ",
+                            title = "open for offers",
                         },
                         widget_kind = "collection",
                     },
                     [3] = {
                         widget_data = {
-                            title = "14+ overpayðŸ˜³",
+                            title = "big overpays only"ðŸ˜³",
                             trades = {
                                 [1] = {
                                     can_vote = false,
                                     recipient_items = {
                                         [1] = {
                                             category = "pets",
-                                            kind = "cow",
+                                            kind = "pig",
                                             properties = {
                                                 age = 6,
                                                 flyable = true,
@@ -35788,7 +35788,7 @@ c( ã£    ã£",
                     },
                     [4] = {
                         widget_data = {
-                            body = "You can pick from my backpack ",
+                            body = "Browse my inventory and make an offer. Fair values only.",
                         },
                         widget_kind = "about_me",
                     },
